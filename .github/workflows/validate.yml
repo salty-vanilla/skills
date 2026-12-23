@@ -1,0 +1,37 @@
+name: Validate skills
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check metadata and resource paths
+        run: |
+          ruby <<'RUBY'
+          require 'yaml'
+          folders = Dir.glob('skills/*/*').select { |p| File.directory?(p) }
+          abort 'No skills found' if folders.empty?
+          names = []
+          folders.each do |folder|
+            Dir.chdir(folder) do
+              doc = File.read('SKILL.md')
+              header = doc.match(/\A---\r?\n(.*?)^---\r?$/m) or abort "Missing metadata in #{folder}"
+              meta = YAML.safe_load(header[1])
+              name = File.basename(folder)
+              abort "Invalid name in #{folder}" unless meta['name'] == name && !names.include?(name)
+              names << name
+              abort "Missing description in #{folder}" if meta['description'].to_s.strip.empty?
+              paths = doc.scan(%r{references/[\w./-]+\.md})
+              if File.file?('agents/openai.yaml')
+                ui = YAML.safe_load(File.read('agents/openai.yaml')).fetch('interface', {})
+                paths.concat(ui.values_at('icon_small', 'icon_large').compact)
+              end
+              paths.uniq.each { |path| abort "Missing #{folder}/#{path}" unless File.file?(path) }
+              puts "#{name}: #{paths.uniq.size} resources checked"
+            end
+          end
+          RUBY
