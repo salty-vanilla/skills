@@ -27,3 +27,23 @@ npx skills add salty-vanilla/skills --skill maintainability-review
 | 引き継ぎ · Comprehensive | 記事公開機能を引き継ぎます。保守性を包括的に調査し、各更新経路と未確認の範囲を示してください。 |
 
 目的と調査の深さは独立して選べます。深さを指定しない場合は Standard です。局所的な修正と移行を伴う改善の比較方法は[投資判断の手引き（英語）](skills/engineering/maintainability-review/references/core/investment.md)にまとめています。
+
+### [ui-ux-review](skills/engineering/ui-ux-review/SKILL.md)
+
+利用者が操作を選んでから結果を確認するまでの手順をたどります。目的の達成を妨げる問題と、影響がまだ分からない見た目の違いを分けて報告します。効果が見込める最小限の改善と確認方法を示し、現状維持がよい場合はその理由を説明します。
+
+```sh
+npx skills add salty-vanilla/skills --skill ui-ux-review
+```
+
+レビューは読み取り専用です。コード、スクリーンショット、操作の録画、安全に操作できる画面のいずれからでも始められます。確認できたことと未検証の範囲を分けて回答します。
+
+| 目的 | 依頼例 |
+|---|---|
+| 差分 · Quick | 今回の差分をUI/UXの観点で簡易レビューしてください。変更後も検索の失敗と検索結果が0件の場合を見分けられますか？ |
+| コードベース · Standard | ui-ux-review で設定画面のスクリーンショット2枚を比較してください。入力欄の整列と、ラベル・入力欄・補足文の間隔を確認したいです。 |
+| 操作フロー · Comprehensive | テスト環境で予約変更の流れを包括的にレビューしてください。キーボードだけでエラーから復帰し、変更後の日付を確認できますか？ |
+
+深さを指定しない場合は Standard です。[評価基準（英語）](skills/engineering/ui-ux-review/references/core/rubric.md)では、利用者の目的、情報設計、操作、視覚デザイン、アクセシビリティの5領域を扱います。
+
+各フォームで保存のタイミングが利用者に伝わるかを調べるには `ui-ux-review` を使います。保存処理を共通化すると今後の変更が楽になるかを判断するには `maintainability-review` を使います。

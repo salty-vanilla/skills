@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI/UX Review"
+  short_description: "Review usability, visual consistency, and accessibility"
+  default_prompt: "Use $ui-ux-review to review the user experience, prioritize improvements, and explain how to verify them."
