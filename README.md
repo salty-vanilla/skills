@@ -6,13 +6,31 @@ My engineering judgment, encoded as agent skills.
 
 I use these skills to make design decisions explicit. When two pieces of code look alike, I want to know whether the same policy forces them to change together. When a change is expensive, I want to know how often we actually make it.
 
+Install a skill with the [skills CLI](https://github.com/vercel-labs/skills) from your project directory.
+
+## Communication
+
+### [show-me](skills/communication/show-me/SKILL.md)
+
+Explain a decision, change or behavior in the reader's language. A short answer can settle a question. When the reader needs to compare cases, trace a path or verify a claim, the skill can use a table, a focused diff, a diagram or an interactive example.
+
+```sh
+npx skills add salty-vanilla/skills --skill show-me
+```
+
+| Goal | Example prompt |
+|---|---|
+| Understand a change | Use show-me on this diff. The form's limit check disappeared. Where can I verify that the limit still applies? |
+| Trace a decision | Show me in Mermaid which orders use today's shipping rule and which use the quoted fee. |
+| Try another explanation | I lost the thread in the diagram. Walk through one order and show what changes when the quote is missing. |
+
+For a design or review you already have, use `show-me` to explain the reasoning and point to the evidence. It preserves open questions and verification gaps.
+
 ## Engineering
 
 ### [maintainability-review](skills/engineering/maintainability-review/SKILL.md)
 
 Follow a new maintainer from reading a requirement to verifying a change. The review identifies extra work, weighs whether to invest in removing it and reports current business impact separately. It can recommend keeping the design.
-
-Install with the [skills CLI](https://github.com/vercel-labs/skills) from your project directory.
 
 ```sh
 npx skills add salty-vanilla/skills --skill maintainability-review

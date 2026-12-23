@@ -1,0 +1,4 @@
+interface:
+  display_name: "Show Me"
+  short_description: "Explain decisions, changes, and how systems work"
+  default_prompt: "Use $show-me to explain this change and show where I can verify its effect."
