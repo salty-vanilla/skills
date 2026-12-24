@@ -29,6 +29,6 @@ Keep filters on retry. Identify retained results as stale when appropriate. Try 
 ## Make the route operable
 
 - Favor native controls. Supply visible labels and associated instructions, errors and states. Check the accessible name, role, value and changes to expanded or selected state. A role alone supplies no keyboard behavior.
-- Plan forward and backward focus, activation, dismissal and return. Keep focus visible and reachable, including under fixed UI. If an opener disappears, choose the next logical target.
+- Plan forward and backward focus, activation, dismissal and return. Keep focus visible and reachable, including under fixed UI. If an opener disappears, choose the next logical target. Try moving immediately after dismissal. A delayed focus update can undo the person's next keystroke.
 - Use feedback that assistive technology can discover. Announce relevant status changes that need no focus move. Avoid repeated announcements on unrelated renders. For invalid input, connect the error and correction to the field and help the person reach it.
 - Check touch and pointer use as well as keys. Provide an alternative to a precise drag, hover or timed interaction when necessary. Make interruption, cancellation and the fate of unsaved work explicit.
