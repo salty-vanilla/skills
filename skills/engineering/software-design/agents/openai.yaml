@@ -1,0 +1,4 @@
+interface:
+  display_name: "Software Design"
+  short_description: "Choose responsibilities, contracts, and verification"
+  default_prompt: "Use $software-design to propose where this rule belongs, what callers can rely on, and how to verify it."
