@@ -32,7 +32,11 @@ Place a shared decision with its owner in the narrowest module both callers may 
 
 **Example** — A box office calls `unassignedSeats`, excludes seats under repair, then books the selected seat. A public availability display needs the same exclusions. Reuse the query and extract the eligibility check from the booking flow. Keep the final availability check and booking at the box office. The maintenance view needs to see damaged seats, so leave its use of the original query intact.
 
-Suppose a separate report also excludes seats under repair. If the new display and box office can share the check without touching the report, leave the report alone. Revisit that choice if the request changes eligibility for all channels or a shared interface change would break the report.
+Suppose a sales report independently applies the same eligibility policy. The last policy change required updating both the report and the box office. Leave the report unchanged for the display request and offer a brief follow-up alongside the result.
+
+> The sales report could also use the box office's eligibility check. We could then update the rule in one place and keep the report's own grouping.
+
+Skip that suggestion for a historical report that must preserve eligibility as of the sale. If the request covers all sales channels or a shared interface change would break a caller, account for the required migration in the design.
 
 ## Keep the caller's job small
 

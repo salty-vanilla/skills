@@ -49,6 +49,8 @@ For design requests, the agent proposes the experience and how to check it. For 
 
 Decide where a rule belongs, what callers can rely on and how to verify a change. Trace the same data or action across features to find existing implementations, including decisions inside callers. When principles conflict, compare the work and risks for the same callers. Keep independent rules separate even when their current values match.
 
+When reuse outside the request could prevent missed updates or save repeated work, the agent briefly suggests what to share and why. It offers the idea once and continues the requested work without expanding the change or waiting for a decision.
+
 ```sh
 npx skills add salty-vanilla/skills --skill software-design
 ```

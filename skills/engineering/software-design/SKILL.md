@@ -51,6 +51,8 @@ For a consequential choice affecting multiple callers, persistent data or a publ
 
 When reuse affects scope, name the existing implementation and the part worth sharing. Distinguish callers to edit from those to check only. Explain what requires an additional migration or why the other uses can stay as they are.
 
+**Offer useful reuse beyond the request.** When you find a shared rule or behavior whose consolidation would prevent inconsistent results or save concrete maintenance work, proactively mention it once as an optional follow-up. Briefly name the affected callers, the smallest part to share and the benefit. Note any material cost. Skip speculative ideas and lookalikes. Keep the extra edits out of scope and continue the requested work without asking for a decision. If the user declines or defers, let it rest unless they reopen it.
+
 When available, use `show-me` to present a decision the reader needs to compare, trace or revisit. Supply the actual alternatives, evidence, uncertainties and checks from this work. Keep the decision, permissions and stopping point here. Integrate the explanation into the same response. No other skill is required.
 
 With or without that skill, honor the requested format and use the smallest useful explanation. A sentence may suffice. Compare alternatives on common criteria or trace one input. For a diagram, focus on the branch that changes the decision and label proposed behavior. Keep unrelated implementation steps out of the view.
