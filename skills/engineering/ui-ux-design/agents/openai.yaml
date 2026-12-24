@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI/UX Design"
+  short_description: "Design consistent, accessible web screens and flows"
+  default_prompt: "Use $ui-ux-design to propose how this screen should work, which existing patterns to reuse, and how to verify the result."
