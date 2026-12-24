@@ -47,7 +47,7 @@ npx skills add salty-vanilla/skills --skill ui-ux-design
 
 ### [software-design](skills/engineering/software-design/SKILL.md)
 
-どこに規則を置き、呼び出し元に何を保証し、どう検証するかを決めます。設計原則が衝突したら、同じ利用条件で各案の手間とリスクを比較します。既存の構成で要件を満たせる場合は、そのまま使う選択肢も検討します。
+どこに規則を置き、呼び出し元に何を保証し、どう検証するかを決めます。同じデータや操作を扱う別の機能を探し、呼び出し元にある判定までたどります。設計原則が衝突したら、同じ利用条件で各案の手間とリスクを比較します。今の値が同じでも、独立して変わる規則は分けておきます。
 
 ```sh
 npx skills add salty-vanilla/skills --skill software-design
@@ -56,10 +56,11 @@ npx skills add salty-vanilla/skills --skill software-design
 | 目的 | 依頼例 |
 |---|---|
 | 設計のみ | software-design で見積と注文のどこまでを共通化するか設計してください。見積時の送料は30日間保証します。コードの変更は不要です。 |
+| 機能追加 | イベントの公開ページに予約できる席数を表示してください。閲覧だけで予約や確認メールの送信が発生しないようにしてください。 |
 | 実装・検証 | 更新通知を30日前から14日前に変更してください。見積の有効期間は変えず、両方の規則をテストしてください。 |
 | 案を比較する | software-design と show-me で、APIの一斉更新と段階移行を比較してください。各段階で使えるクライアントを示してください。 |
 
-影響の大きい変更では、編集前に設計を示し、新しい事実が分かれば判断を見直します。複数案の比較や処理の流れの説明には `show-me` を併用できます。`software-design` 単独でも利用できます。
+影響の大きい変更では、編集前に設計を示し、新しい事実が分かれば判断を見直します。`software-design` は単独で利用できます。`ui-ux-design` が見つけた画面や部品をもとに調査を進め、複数案の比較や処理の流れの説明に `show-me` を使うこともできます。
 
 ### [maintainability-review](skills/engineering/maintainability-review/SKILL.md)
 

@@ -47,7 +47,7 @@ For design requests, the agent proposes the experience and how to check it. For 
 
 ### [software-design](skills/engineering/software-design/SKILL.md)
 
-Decide where a rule belongs, what callers can rely on and how to verify a change. When principles conflict, compare the work and risks for the same callers. Keep the current structure when it fits.
+Decide where a rule belongs, what callers can rely on and how to verify a change. Trace the same data or action across features to find existing implementations, including decisions inside callers. When principles conflict, compare the work and risks for the same callers. Keep independent rules separate even when their current values match.
 
 ```sh
 npx skills add salty-vanilla/skills --skill software-design
@@ -56,10 +56,11 @@ npx skills add salty-vanilla/skills --skill software-design
 | Goal | Example prompt |
 |---|---|
 | Design only | Use software-design to decide what quote and checkout can share. We guarantee quoted shipping fees for 30 days. Leave the code unchanged. |
+| Add a feature | Show the number of available seats on the public event page. Viewing the page must never book a seat or send a confirmation. |
 | Implement and verify | Change renewal notices from 30 to 14 days in advance. Keep quote validity unchanged and test both rules. |
 | Compare options | Use software-design and show-me to compare a coordinated API upgrade with a phased migration. Show which clients work at each stage. |
 
-For consequential changes, the agent shows the design before editing and revisits it if new evidence changes the decision. The optional `show-me` skill helps explain alternatives and trace behavior. You can use `software-design` on its own.
+For consequential changes, the agent shows the design before editing and revisits it if new evidence changes the decision. The skill works on its own. It can build on examples found by `ui-ux-design` and use `show-me` to explain alternatives and trace behavior.
 
 ### [maintainability-review](skills/engineering/maintainability-review/SKILL.md)
 

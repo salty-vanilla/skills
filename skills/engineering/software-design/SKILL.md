@@ -22,11 +22,15 @@ Use existing review findings as evidence within their stated scope and confidenc
 
 Read applicable project instructions, prior decisions and nearby examples. Trace a representative input through the callers, rule, state changes and observable result. Check tests and at least one condition that could change the conclusion. For new software, start with the first consumer and a success and failure example.
 
+Before introducing a component or function, or using existing data or rules in a new place, identify the decisions the caller needs. Follow the same data or action to an existing consumer, even when names differ. Trace how it prepares inputs, what the existing implementation provides and what its caller still decides. Follow the result through to any writes or notifications. When `ui-ux-design` has already identified a comparable screen, state or intentional difference, start from that evidence.
+
 Separate the requested change, guarantees to keep, and incidental conventions. When an old test conflicts with the request, determine whether it captures a compatibility promise, superseded behavior or a defect. Resolve material uncertainty from available evidence first.
 
 ## Choose a design
 
 Start with the smallest change that uses the existing structure. Keeping it can be the right decision. For a local, reversible edit, a nearby precedent and focused checks may settle the choice.
+
+Separate discovery from the proposed edits. Start with the requested path and the existing code that owns the rule. For each additional caller, ask **which requirement would fail if its code stayed unchanged?** If none, leave it out of the change. Similar code alone does not justify migrating another caller. Check affected callers even when their code stays unchanged.
 
 When several callers or rules are involved, compare the minimal change with a credible alternative on the same cases. Translate principles into concrete work or harm. Eliminate options that violate a requirement. If only one option is viable, say what ruled out the others.
 
@@ -37,13 +41,15 @@ Read only the guides relevant to the choice, relative to this file.
 | When the question is about | Read |
 |---|---|
 | Conflicting principles, competing options, incomplete evidence or a costly commitment | [Decisions](references/decisions.md) |
-| Where to put a rule, what to share, what to hide or how to support variation | [Boundaries](references/boundaries.md) |
+| Finding an existing implementation, deciding what to share, placing a rule or supporting variation | [Boundaries](references/boundaries.md) |
 | Data meaning, substitution, public behavior, stored records or independently released consumers | [Contracts](references/contracts.md) |
 | How to expose a mistake, isolate effects, verify compatibility or evaluate performance | [Verification](references/verification.md) |
 
 ## Show the decision where it matters
 
 For a consequential choice affecting multiple callers, persistent data or a public contract, show the proposed design **before the affected edits**. Lead with what changes and what stays guaranteed. Identify the owner, the reason, the cost to affected users and a check that could expose a mistake. Distinguish confirmed requirements, recommendations and unresolved choices. Keep routine local changes brief.
+
+When reuse affects scope, name the existing implementation and the part worth sharing. Distinguish callers to edit from those to check only. Explain what requires an additional migration or why the other uses can stay as they are.
 
 When available, use `show-me` to present a decision the reader needs to compare, trace or revisit. Supply the actual alternatives, evidence, uncertainties and checks from this work. Keep the decision, permissions and stopping point here. Integrate the explanation into the same response. No other skill is required.
 

@@ -17,6 +17,20 @@ Suppose shipping is free from ¥5,000 after discounts, except for remote islands
 
 An isolated rule test can pass while checkout supplies the wrong amount. Check the wiring at the caller and the promised output, including a stored value when applicable. For a guaranteed quote, use an agreed fee that differs from today's result.
 
+## Check a shared decision at its callers
+
+Give the existing and new callers equivalent inputs, including a case that separates plausible implementations. Derive the expected result for each from its requirements. Two callers can agree on the same wrong answer. Check intentional differences and forbidden effects separately.
+
+For example, start each path with one available seat, one unassigned seat under repair and one booked seat. Use an isolated fixture that records bookings and messages.
+
+| Path | Expected result | Effects to observe |
+|---|---|---|
+| Public availability display | One seat available | No booking or confirmation, even after refreshing |
+| Box office | The same seat is eligible | Confirming it once creates one booking and one confirmation |
+| Maintenance view using the original query | Both unassigned seats remain visible | Opening the view creates no booking |
+
+Exercise the action that would normally cause the effect. Use the successful booking to confirm the fixture can detect it. If the seat is taken after the preview, verify that the final check still prevents a second booking.
+
 ## Make failures observable without exposing internals
 
 - **Time or external state** — If the decisive branch is hard to reach, separate retrieval from the decision. Pass a fixed instant and the needed data, or a narrow function when timing matters. Test before, at and after the cutoff. Keep a check for retrieval, time conversion and missing data in the actual integration.
