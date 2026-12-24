@@ -47,14 +47,23 @@ Read the [rubric](references/core/rubric.md) and [finding criteria](references/c
 
 Use the most direct evidence even in Quick. In Standard prefer Static and Visual together where available. Include Interaction for flows and behavioral claims when feasible. In Comprehensive combine all available methods. Keep the requested depth if a method is unavailable. Mark the resulting gaps and continue. Distinguish supplied evidence from your own observations and unexecuted checks.
 
-## 4. Test and challenge each finding
+## 4. Look beyond a successful walkthrough
 
-1. Follow the task to its success condition. Compare the relevant normal and alternative states. For a repeated pattern, look for a comparable use outside the immediate target when in scope.
+Apply the relevant checks to the changed or requested area. Keep Quick focused on one example.
+
+- **Same meaning elsewhere** — Even on a new screen, look for the same object, status or action in scope. Compare a matching case, including how users recognize it and what they can do. Account for role differences.
+- **Navigation and selection** — When navigation matters, check whether the intended destination is reachable from each relevant entry, including direct links without app history where supported. For selection, check the available actions before selection, while selected and after clearing or completion.
+- **Whole and detail** — With rendered evidence, inspect the whole view for priority and density, then a representative component for grouping, spacing and emphasis. A successful task or a page that fits can still hide a local mismatch.
+- **What could be removed?** — For competing cues or controls, ask what this person would lose without each one in this state. Check for repetition or a new meaning the data cannot support. Preserve orientation, accessible names, recovery and required content.
+
+## 5. Challenge each finding
+
+1. Follow the task to its success condition. Compare the relevant normal and alternative states.
 2. Record the expected outcome and its basis, actual evidence and location. Explain what the user must do, infer or repeat. Keep suspected causes and predicted user responses separate. Choose verbs that match the evidence, such as “the rule disables the outline”, “the screenshot shows” or “I reproduced”.
 3. Look for evidence that changes the conclusion, including valid differences, alternative paths and exceptions. Apply the finding criteria. Group symptoms sharing a cause and remedy under one primary rubric ID.
 4. Compare keeping the current behavior with the smallest useful correction. Give a way to verify the result and preserve working behavior. Avoid a redesign or a shared abstraction without supporting evidence.
 
-## 5. Report
+## 6. Report
 
 Lead with the conclusion, scope, methods used and any material limits. Distinguish a change from current behavior. Report only supported findings, with no minimum count. If none qualify, say so within the reviewed scope and identify material unknowns.
 

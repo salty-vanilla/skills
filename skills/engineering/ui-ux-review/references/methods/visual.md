@@ -2,12 +2,12 @@
 
 Identify the view, viewport or image dimensions if known, content, locale, state and relevant breakpoint. Distinguish supplied images from live rendering. Compare after fonts and asynchronous content settle unless the transition itself is the issue.
 
-## Inspect the composition
+## Inspect at two scales
 
-- Locate the information needed for the next decision. Compare the visual emphasis of primary actions, alternatives, warnings, prices and distractions.
-- Check grouping within each unit before comparing units. For a hint, compare its distance to its own field and to the next field. Consider borders, labels and headings that establish ownership.
-- Check the relevant edge, column, centerline or text baseline. Allow for nesting, intentional optical adjustments, writing direction and differences in density.
-- Compare the treatment of repeated roles and whether different statuses are distinguishable. Inspect long text, localized values and smaller widths when available. Look for clipping, overlap and lost context.
+1. **Whole view** — Locate the next decision. Compare its prominence with competing headings, fills, borders, bold text and warnings. Check how much can be scanned together. Mentally remove a repeated cue. Does that lose a distinction, an accessible equivalent or a way to recover? Redundancy can be useful.
+2. **Inside a representative unit** — Inspect a changed or dense row, card or field group. Compare the gap from the preceding content to a divider and from the divider to the following content, then compare a similar boundary. Check within-group versus between-group spacing, columns, baselines, icons, digits and units. Account for nesting, labels, direction and optical corrections.
+
+Compare the same state across available views and distinct states within a view. Include long text or smaller widths when relevant. Look for clipping, overlap and lost context. A personal preference for lighter styling or equal gaps alone warrants no finding.
 
 ## Measure only what the evidence supports
 

@@ -2,7 +2,9 @@
 
 ## Find a comparable use before creating one
 
-Start with applicable product requirements and the project's design system. Search by visible label, role or event as well as by component name. Follow imports, examples and consumers to the implementation. A recurring workaround may be common even when the documented pattern would meet the need.
+Start with applicable product requirements and the project's design system. Search by visible label, role or event as well as by component name. Trace the data field, status value or message key to other consumers. Follow imports, examples and tests to the implementation. A recurring workaround may be common even when the documented pattern would meet the need.
+
+When the same data serves different tasks, match one record in a meaningful state. Compare wording, icon, color role and available actions. Check the state most likely to change the interpretation. For example, a public timetable and a dispatch console can share how they mark a cancellation without sharing the power to cancel. Reuse a status formatter if it fits. Avoid importing editing behavior into a read-only view.
 
 Pick a peer with the same purpose, permissions, state, locale, device and density where practical. Identify relevant differences. Compare these separately.
 

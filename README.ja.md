@@ -31,7 +31,7 @@ npx skills add salty-vanilla/skills --skill show-me
 
 ### [ui-ux-design](skills/engineering/ui-ux-design/SKILL.md)
 
-利用者が何を判断し、どう操作し、どこで結果を確認するかをもとにWeb画面と操作の流れを設計します。新しく作る前に既存の部品や配置を調べ、画面間で揃える余白や位置、操作の結果に応じて変える文言や表示を決めます。
+利用者が何を判断し、どう操作し、どこで結果を確認するかをもとにWeb画面と操作の流れを設計します。同じ情報を扱う既存画面を探し、用途に合う部品を再利用します。実装や試作を見せる前に、画面全体と変更した部品を見直し、今の状態で不要な表示がないかを確かめます。修正後は同じ条件で再確認します。
 
 ```sh
 npx skills add salty-vanilla/skills --skill ui-ux-design
@@ -81,7 +81,7 @@ npx skills add salty-vanilla/skills --skill maintainability-review
 
 ### [ui-ux-review](skills/engineering/ui-ux-review/SKILL.md)
 
-利用者が操作を選んでから結果を確認するまでの手順をたどります。目的の達成を妨げる問題と、影響がまだ分からない見た目の違いを分けて報告します。効果が見込める最小限の改善と確認方法を示し、現状維持がよい場合はその理由を説明します。
+利用者が画面を開き、結果を確認して次の場所へ移るまでの手順をたどります。別の画面で同じ状態がどう表現されるか、部品内部の余白がどう見えるかも調べます。目的の達成を妨げる問題と、影響がまだ分からない見た目の違いを分けて報告します。効果が見込める最小限の改善と確認方法を示し、現状維持がよい場合はその理由を説明します。
 
 ```sh
 npx skills add salty-vanilla/skills --skill ui-ux-review

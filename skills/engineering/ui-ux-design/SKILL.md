@@ -22,7 +22,7 @@ Help a person make a decision, act on it and verify the outcome. Reply in the re
 
 Identify the person, context, entry point, decision and observable result. Trace one path through the response and, where relevant, the return visit. Pick a condition that could change the design, such as a failed submission, a narrow screen or a different input method. Distinguish requirements, observed behavior and assumptions.
 
-Before creating UI, inspect applicable project guidance, design examples and comparable screens. Look for existing components, variants, layout parents, tokens and tests. Check that the meaning, timing and states match. Reuse the parts that fit. Check implementation reuse, visual consistency and behavioral consistency independently.
+Before creating UI, inspect project guidance, design examples, comparable screens and tests. For a new view of existing data, trace the same object, state or action to other screens even if their layouts and component names differ. Where a precedent exists, pick a concrete example to compare again after implementation. Decide what must carry over and what changes with the audience. Reuse components, variants, layout parents and tokens that fit. Check behavior, appearance and implementation reuse separately.
 
 ## Turn the design into observable checks
 
@@ -39,8 +39,8 @@ Consider all five areas even for a layout change. Apply accessibility throughout
 Read only the guides that affect this decision, relative to this file.
 
 - [Tasks](references/tasks.md) for goals, navigation, content, comparisons and consequential choices.
-- [Patterns](references/patterns.md) for cross-screen consistency, reuse, a shared change or a first design without a precedent.
-- [Interaction](references/interaction.md) for input, focus, delayed results, returning to a task and failure recovery.
+- [Patterns](references/patterns.md) for a new view of existing data, cross-screen consistency, reuse, shared changes or a first design without a precedent.
+- [Interaction](references/interaction.md) for navigation, selection, input, focus, delayed results and failure recovery.
 - [Layout](references/layout.md) for hierarchy, alignment, spacing, legibility and responsive behavior.
 - [Verification](references/verification.md) for checking a change, selecting evidence or handling limited access.
 
@@ -60,6 +60,14 @@ For shared patterns, consequential actions or changes across screens, explain th
 
 Work independently when other skills are absent. Keep one explanation, one set of checks and the original stopping point. A fix does not require a new audit.
 
-## Check the delivered result
+## Check and refine before presenting the result
 
-For implementation or a working prototype, test the changed behavior, a guarantee to keep and a relevant counterexample. Inspect rendered layout for visual changes and exercise interactions in a safe environment when available. Revisit the affected decision if evidence changes. Report results, actual conditions and material gaps. Distinguish source inspection, rendering, interaction and user research. Keep unrelated cleanup outside the change.
+For implementation or a working prototype, test the changed behavior, a guarantee to keep and a relevant counterexample in a safe environment when available. For navigation, try the supported entry and exit paths, including direct links where relevant. For selection, check which actions work before selection, while selected and after clearing or completion.
+
+Even when those checks pass, challenge the design within the changed area. For visible changes, use a representative rendered state when available.
+
+1. **Whole view, then detail** — What draws attention first? Inspect a changed row, card or control up close. Check spacing on both sides of boundaries, alignment, type and emphasis. Look beyond whether everything fits.
+2. **Question each prominent element** — If it disappeared in this state, what would the person lose? Remove unnecessary repetition or reduce emphasis. Preserve required information, orientation, accessible names and recovery.
+3. **Compare** — Revisit the same example on the other screen where available. Check what stayed recognizable and why any difference is useful.
+
+Correct supported problems within scope. Render or exercise the same case again and verify that an unaffected case still works. Keep stylistic preferences open. Report material decisions, evidence and gaps briefly. Distinguish source inspection, rendering, interaction and user research. When a check is unavailable, name the state and observation still needed.

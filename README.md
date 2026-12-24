@@ -31,7 +31,7 @@ Choose a design skill to plan or implement a change, or a review skill to assess
 
 ### [ui-ux-design](skills/engineering/ui-ux-design/SKILL.md)
 
-Design web screens and flows around what someone needs to decide, do and confirm. Look for existing components and layout patterns before creating new ones. Compare alignment, spacing and behavior across screens, including cases where different actions need different feedback.
+Design web screens and flows around what someone needs to decide, do and confirm. Find where the same information already appears and reuse what fits. Before presenting a working change, inspect the whole view and a changed component, reconsider unnecessary elements and recheck fixes under the same conditions.
 
 ```sh
 npx skills add salty-vanilla/skills --skill ui-ux-design
@@ -81,7 +81,7 @@ Choose mode and depth independently. Standard is the default. See the [investmen
 
 ### [ui-ux-review](skills/engineering/ui-ux-review/SKILL.md)
 
-Follow a user from choosing an action to confirming the result. The review separates obstacles to the task from visual differences whose impact is unclear. It recommends the smallest useful change and a way to verify it, or explains why to keep the current design.
+Follow a user from entry to the result and the next destination. Compare how screens present the same state and inspect spacing inside components. The review separates obstacles to the task from visual differences whose impact is unclear. It recommends the smallest useful change and a way to verify it, or explains why to keep the current design.
 
 ```sh
 npx skills add salty-vanilla/skills --skill ui-ux-review

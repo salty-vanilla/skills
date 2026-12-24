@@ -29,6 +29,12 @@ Follow the project's target. Otherwise use relevant WCAG 2.2 A and AA criteria f
 - Measure the effective pointer target (2.5.8), ordinarily at least 24 by 24 CSS px. Check exceptions such as sufficient spacing, an equivalent control or an inline target.
 - For relevant status messages, check that assistive technology can obtain the update without receiving focus (4.1.3). Distinguish a change of context.
 
+## Challenge a working screen
+
+Keep the viewport, content and state stable. Identify the information needed first, then inspect one affected unit with realistic content. For a divider, compare the gaps to the nearest content on both sides and to a similar boundary. Check whether padding, line height and container gaps add up on just one side. Weigh the result against grouping and density. Equal gaps are useful for equal groups, while a heading may belong closer to what follows.
+
+For competing text, badges, icons and controls, consider a quieter version or one without the element. What would someone miss on direct entry, after clearing a selection or with the controls hidden? Check whether a cue implies urgency, a status or an action that the data cannot support. Keep distinctions needed for orientation, safety or nonvisual use. If a requirement seems redundant, surface the tradeoff before dropping it.
+
 ## Close the loop
 
-If the result differs, revisit the specific assumption, adjust within scope and repeat the affected checks. Report the outcome and evidence in the requester's language. For a material gap, say exactly which state or condition is unverified and what would settle it. Preserve traceable locations for a requested review. Avoid turning every task into an audit or scoring the interface.
+Revisit the assumption behind a mismatch. After a fix, render or exercise the same case again and check for a nearby regression. More space inside a row may push the last action out of reach. Compare any shared change with an unaffected variant. Report the outcome and evidence in the requester's language. For a material gap, say exactly which state or condition is unverified and what would settle it. Preserve traceable locations for a requested review. Avoid turning every task into an audit or scoring the interface.

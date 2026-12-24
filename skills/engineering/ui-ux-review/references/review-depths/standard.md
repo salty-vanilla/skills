@@ -1,6 +1,6 @@
 # Standard — compare representative examples
 
-Choose a representative task and a useful comparison within scope. A peer screen, an alternative state or a before/after pair may be sufficient. Explain the selection and any important gaps. With one artifact, inspect what it can show.
+Choose a representative task and comparisons that support the claims. A before/after pair can establish a change. Cross-screen consistency needs a comparable use or an applicable convention. Explain the selection and any important gaps. With one artifact, inspect what it can show.
 
 - For Diff, compare the changed task and an affected use, especially when a shared pattern changed.
 - For Codebase, compare repeated interactions under equivalent conditions. Include an intentional variant when it helps test the proposed rule.

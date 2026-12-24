@@ -7,7 +7,8 @@ Use a permitted preview, isolated test flow or supplied recording. State which s
 1. Record the entry state and the result that would prove success. Select the relevant viewport and input method. Start from cues the user can access.
 2. For each important action, check how the target and consequence are communicated, what changes immediately and how the eventual result is confirmed. Distinguish “received” from “completed.”
 3. Where safely available, inspect delay, failure, no results, invalid input, dismissal or retry. Observe what the user must repeat, whether feedback identifies a next step and whether stale information looks current.
-4. Verify what remains after returning to the previous view, reopening a panel or refreshing when safe. Avoid reloading a real submission or discarding unsaved work.
+4. For selection, compare the target, availability and actual effect of each dependent control before selection, while selected and after clearing or completion. A visible unavailable action may help explain a prerequisite.
+5. For navigation, first try to reach the intended next destination. Compare in-app entry with a fresh direct link where supported. When controls hide, check how an operator recovers them after idle or fullscreen. A dedicated display may intentionally limit exits. Distinguish exiting fullscreen from leaving a screen. Then verify what survives return, reopening or a safe refresh. Avoid reloading a real submission or discarding unsaved work.
 
 ## Alternative access
 

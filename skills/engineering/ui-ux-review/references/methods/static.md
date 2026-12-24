@@ -2,7 +2,7 @@
 
 1. Start at a real entry point, consumer, requirement or test. Identify the relevant role, state and branch. Trace the visible label, semantic control, focus behavior, event and resulting state as far as the evidence allows.
 2. For stateful screens, distinguish initial, pending, empty, rejected and successful results. Follow what happens to prior values and user input. Check parent updates, shared stores and alternative handlers before calling a transition missing.
-3. For repeated UI, search for an established component, pattern or style in comparable uses. Inspect its variants, defaults, local overrides, parent layout and theme. Follow values to the actual style source. A declaration can be overridden or conditional.
+3. When checking consistency, look for existing components and styles. Trace a domain field, status value, message key or event to other consumers, even with unrelated component names. Match the same state and compare labels, symbols, color roles and actions. Check variants, defaults, parent layout, theme and local overrides. Confirm which values apply. Separate implementations alone do not establish a UX problem.
 4. Check project instructions, acceptance criteria, design examples and relevant test assertions. Describe exactly what a test specifies or what an available result demonstrates. Never report a test as passed just because it exists.
 
 ## What can stand on code alone?

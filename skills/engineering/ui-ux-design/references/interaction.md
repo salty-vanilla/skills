@@ -20,6 +20,8 @@ On reopening, read the authoritative current and pending values. A transient suc
 
 ## Match the next action to the state
 
+For actions that need a selection, check the initial state, selection, completion or clearing, and loss of the target after a refresh. Which object would the action affect now? Omit an irrelevant action, explain a useful prerequisite or keep it active if it has a meaningful effect without a selection. Preserve a logical focus destination when controls disappear or become disabled.
+
 Make the trigger and target recognizable before activation. If an action is unavailable, show the reason and how to proceed where possible. Avoid an unexpected change of context on focus or input. When filters require an explicit Apply action, distinguish pending edits from the active criteria. Instant filtering may suit a different context. Make the timing apparent in both.
 
 For a list, an initial prompt, loading, successful empty result and retrieval failure can all have zero visible rows. Offer search, progress, a filter adjustment or retry respectively. Offer creation when the collection is known to be empty and the person has permission. A filtered count cannot establish that the collection is empty.
@@ -27,6 +29,8 @@ For a list, an initial prompt, loading, successful empty result and retrieval fa
 Keep filters on retry. Identify retained results as stale when appropriate. Try two searches in quick succession with responses arriving in reverse order. Check that the current query and results still agree.
 
 ## Make the route operable
+
+When changing navigation, trace how each relevant role reaches the next destination. Try the normal route and, where supported, a direct link in a fresh tab with no app history. Distinguish closing a panel, leaving fullscreen and leaving the page. For auto-hidden controls check recovery after idle with the supported inputs. A dedicated display may intentionally lack an exit for viewers. Check the operator's route without widening access.
 
 - Favor native controls. Supply visible labels and associated instructions, errors and states. Check the accessible name, role, value and changes to expanded or selected state. A role alone supplies no keyboard behavior.
 - Plan forward and backward focus, activation, dismissal and return. Keep focus visible and reachable, including under fixed UI. If an opener disappears, choose the next logical target. Try moving immediately after dismissal. A delayed focus update can undo the person's next keystroke.
