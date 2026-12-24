@@ -7,6 +7,23 @@ My engineering judgment, encoded as agent skills.
 I use these skills to make design decisions explicit. When two pieces of code look alike, I want to know whether the same policy forces them to change together. When a change is expensive, I want to know how often we actually make it.
 
 ## Engineering
+Choose a design skill to plan or implement a change, or a review skill to assess existing work.
+
+### [ui-ux-design](skills/engineering/ui-ux-design/SKILL.md)
+
+Design web screens and flows around what someone needs to decide, do and confirm. Look for existing components and layout patterns before creating new ones. Compare alignment, spacing and behavior across screens, including cases where different actions need different feedback.
+
+```sh
+npx skills add salty-vanilla/skills --skill ui-ux-design
+```
+
+| Goal | Example prompt |
+|---|---|
+| Design only | Use ui-ux-design to plan an email change form alongside display name settings. Which parts can we reuse if the new address requires confirmation? |
+| Compare states | Prototype the search results page at mobile width. Show how someone can recover from no matches and from a failed request. |
+| Implement and verify | Align the save buttons with the inputs on both settings pages. Check long labels, validation errors and keyboard navigation. |
+
+For design requests, the agent proposes the experience and how to check it. For implementation requests, it makes the change and reports what it verified. Use `ui-ux-design` on its own or with `software-design` for technical decisions and `show-me` for visual explanations.
 
 ### [maintainability-review](skills/engineering/maintainability-review/SKILL.md)
 
