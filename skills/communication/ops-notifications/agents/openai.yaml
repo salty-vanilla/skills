@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ops Notifications"
+  short_description: "Draft operational alerts and reports grounded in evidence"
+  default_prompt: "Use $ops-notifications to check this notification against the data and correct only what could mislead its readers."
