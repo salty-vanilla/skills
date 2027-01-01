@@ -26,6 +26,22 @@ npx skills add salty-vanilla/skills --skill show-me
 
 For a design or review you already have, use `show-me` to explain the reasoning and point to the evidence. It preserves open questions and verification gaps.
 
+### [ops-notifications](skills/communication/ops-notifications/SKILL.md)
+
+Write or review an operational email or chat message so the reader can tell what changed, how much was observed and whether a known response is due. The skill keeps missing data separate from zero and a smaller count separate from resolved items. If the current message already supports the decision, it recommends leaving it alone.
+
+```sh
+npx skills add salty-vanilla/skills --skill ops-notifications
+```
+
+| Goal | Example prompt |
+|---|---|
+| Write a report | Use ops-notifications to write the daily email. Yesterday we saw three findings across ten accounts. Two accounts timed out today and the other eight had none. |
+| Check an alert | Does this alarm event support the phrase “five consecutive minutes”? Review the wording only. |
+| Design a template | Show how the backup summary reads when no jobs failed, one failed or the results could not be collected. |
+
+Use `ops-notifications` for the message a recipient will receive. Use `show-me` to explain how the monitoring rule works.
+
 ## Engineering
 Choose a design skill to plan or implement a change, or a review skill to assess existing work.
 
