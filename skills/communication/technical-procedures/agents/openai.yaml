@@ -1,0 +1,4 @@
+interface:
+  display_name: "Technical Procedures"
+  short_description: "Write and review procedures, runbooks and diagnostic playbooks"
+  default_prompt: "Use $technical-procedures to write a runbook with clear checks, stop conditions and handoff instructions."

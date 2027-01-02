@@ -42,6 +42,22 @@ npx skills add salty-vanilla/skills --skill ops-notifications
 
 受信者に届く文面には `ops-notifications`、監視ルールの仕組みの説明には `show-me` を使います。
 
+### [technical-procedures](skills/communication/technical-procedures/SKILL.md)
+
+技術者が作業結果を確認し、続行できない場合は安全に中止・引き継ぎできる手順を作成・レビューします。既知の作業はRunbook、原因の切り分けはPlaybookとして整理します。
+
+```sh
+npx skills add salty-vanilla/skills --skill technical-procedures
+```
+
+| 目的 | 依頼例 |
+|---|---|
+| 作成 | APIの受付後にデプロイの完了を確認する手順を書いてください。 |
+| レビュー | この再試行手順をレビューしてください。応答が途切れても安全に再開できますか？ |
+| 引き継ぎ | 参照権限のみの担当者向けに、調査手順とデプロイ担当へ渡す情報を整理してください。 |
+
+通知文には `ops-notifications`、受信後の作業手順には `technical-procedures` を使います。
+
 ## エンジニアリング
 変更を設計・実装する場合は設計スキルを、既存の画面やコードを評価する場合はレビュースキルを使います。
 
