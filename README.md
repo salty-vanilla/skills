@@ -42,6 +42,22 @@ npx skills add salty-vanilla/skills --skill ops-notifications
 
 Use `ops-notifications` for the message a recipient will receive. Use `show-me` to explain how the monitoring rule works.
 
+### [technical-procedures](skills/communication/technical-procedures/SKILL.md)
+
+Write or review instructions that help operators verify the outcome or stop and hand off. Use a short how-to for a lookup, a runbook for a known operation or a playbook to choose the next investigation.
+
+```sh
+npx skills add salty-vanilla/skills --skill technical-procedures
+```
+
+| Goal | Example prompt |
+|---|---|
+| Write | Document how to check deployment completion after the API accepts the request. |
+| Review | Review this retry procedure. Can a responder resume safely after losing the response? |
+| Hand off | Write a playbook for a read-only operator. What should the deployment team receive? |
+
+Use `ops-notifications` for the alert and `technical-procedures` for the work that follows.
+
 ## Engineering
 Choose a design skill to plan or implement a change, or a review skill to assess existing work.
 
